@@ -85,7 +85,7 @@ Dapur-Indeks-Pencarian-resep-Nusantara/
 
 1. **Masuk ke direktori proyek:**
    ```powershell
-   cd "D:\Tugas 3 Temu Kembali Informasi"
+   cd "D:\Dapur-Indeks-Pencarian-resep-Nusantara"
    ```
 
 2. **Buat (jika belum ada) dan aktifkan *virtual environment*:**
