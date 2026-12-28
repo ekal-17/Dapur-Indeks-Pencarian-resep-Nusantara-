@@ -1,0 +1,11 @@
+query,ground_truth,tfidf_top5,bm25_top5,semantic_top5,hybrid_rrf_top5,overlap_bm25_sem
+resep ayam penyet sambal pedas,"D14, D15, D3, D4, D7","D23, D97, D177, D57, D194","D7, D89, D77, D181, D175","D68, D36, D51, D126, D66","D97, D66, D51, D177, D57",0
+masakan berkuah santan gurih,"D11, D15, D16, D6, D8","D146, D126, D156, D54, D114","D182, D77, D54, D36, D70","D190, D113, D75, D198, D123","D77, D70, D126, D182, D54",0
+camilan manis pisang keju praktis,"D10, D13, D18, D7, D8","D116, D113, D42, D107, D179","D96, D42, D103, D116, D107","D42, D116, D172, D119, D65","D42, D116, D107, D65, D119",2
+tumisan sayur sehat untuk makan siang,"D12, D14, D2, D5, D7","D90, D120, D150, D78, D100","D90, D120, D37, D77, D100","D90, D120, D74, D79, D109","D90, D120, D166, D77, D81",2
+sambal terasi bawang tahan lama,"D1, D3, D4, D5, D7","D175, D105, D57, D66, D97","D175, D97, D57, D33, D158","D144, D30, D191, D190, D104","D30, D29, D97, D33, D175",0
+olahan daging sapi empuk bumbu kecap,"D1, D11, D15, D5, D7","D133, D184, D82, D108, D122","D82, D133, D108, D159, D184","D159, D133, D57, D177, D194","D133, D159, D82, D184, D36",2
+sup hangat saat cuaca dingin,"D11, D12, D14, D6, D8","D20, D48, D127, D187, D106","D48, D172, D187, D151, D188","D20, D189, D187, D182, D77","D187, D20, D189, D182, D106",1
+gorengan renyah untuk teman minum teh,"D1, D3, D4, D5, D7","D173, D22, D123, D88, D39","D173, D22, D158, D39, D123","D26, D123, D77, D136, D190","D123, D26, D77, D173, D79",1
+menu sarapan cepat tanpa ribet,"D1, D2, D4, D5, D6","D126, D5, D54, D198, D171","D171, D198, D126, D5, D12","D5, D12, D77, D72, D126","D5, D12, D126, D77, D198",3
+hidangan laut bakar bumbu marinasi,"D1, D2, D3, D4, D5","D176, D164, D96, D39, D194","D39, D176, D96, D194, D31","D16, D147, D96, D196, D112","D96, D164, D97, D194, D39",1

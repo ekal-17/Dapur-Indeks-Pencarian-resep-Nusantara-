@@ -1,0 +1,41 @@
+Metode,Query,P@5,R@5,RR,AP@5
+TF-IDF/VSM,resep ayam penyet sambal pedas,0.0,0.0,0.0455,0.0
+TF-IDF/VSM,masakan berkuah santan gurih,0.0,0.0,0.1111,0.0
+TF-IDF/VSM,camilan manis pisang keju praktis,0.0,0.0,0.0714,0.0
+TF-IDF/VSM,tumisan sayur sehat untuk makan siang,0.0,0.0,0.05,0.0
+TF-IDF/VSM,sambal terasi bawang tahan lama,0.0,0.0,0.0238,0.0
+TF-IDF/VSM,olahan daging sapi empuk bumbu kecap,0.0,0.0,0.0345,0.0
+TF-IDF/VSM,sup hangat saat cuaca dingin,0.0,0.0,0.0233,0.0
+TF-IDF/VSM,gorengan renyah untuk teman minum teh,0.0,0.0,0.1111,0.0
+TF-IDF/VSM,menu sarapan cepat tanpa ribet,0.2,0.2,0.5,0.1
+TF-IDF/VSM,hidangan laut bakar bumbu marinasi,0.0,0.0,0.0127,0.0
+BM25,resep ayam penyet sambal pedas,0.2,0.2,1.0,0.2
+BM25,masakan berkuah santan gurih,0.0,0.0,0.0714,0.0
+BM25,camilan manis pisang keju praktis,0.0,0.0,0.0588,0.0
+BM25,tumisan sayur sehat untuk makan siang,0.0,0.0,0.0625,0.0
+BM25,sambal terasi bawang tahan lama,0.0,0.0,0.0312,0.0
+BM25,olahan daging sapi empuk bumbu kecap,0.0,0.0,0.0208,0.0
+BM25,sup hangat saat cuaca dingin,0.0,0.0,0.0093,0.0
+BM25,gorengan renyah untuk teman minum teh,0.0,0.0,0.1111,0.0
+BM25,menu sarapan cepat tanpa ribet,0.2,0.2,0.25,0.05
+BM25,hidangan laut bakar bumbu marinasi,0.0,0.0,0.0115,0.0
+Semantic Search,resep ayam penyet sambal pedas,0.0,0.0,0.0256,0.0
+Semantic Search,masakan berkuah santan gurih,0.0,0.0,0.05,0.0
+Semantic Search,camilan manis pisang keju praktis,0.0,0.0,0.0175,0.0
+Semantic Search,tumisan sayur sehat untuk makan siang,0.0,0.0,0.0323,0.0
+Semantic Search,sambal terasi bawang tahan lama,0.0,0.0,0.0667,0.0
+Semantic Search,olahan daging sapi empuk bumbu kecap,0.0,0.0,0.0312,0.0
+Semantic Search,sup hangat saat cuaca dingin,0.0,0.0,0.0179,0.0
+Semantic Search,gorengan renyah untuk teman minum teh,0.0,0.0,0.037,0.0
+Semantic Search,menu sarapan cepat tanpa ribet,0.2,0.2,1.0,0.2
+Semantic Search,hidangan laut bakar bumbu marinasi,0.0,0.0,0.0192,0.0
+Hybrid (RRF),resep ayam penyet sambal pedas,0.0,0.0,0.0714,0.0
+Hybrid (RRF),masakan berkuah santan gurih,0.0,0.0,0.1667,0.0
+Hybrid (RRF),camilan manis pisang keju praktis,0.0,0.0,0.027,0.0
+Hybrid (RRF),tumisan sayur sehat untuk makan siang,0.0,0.0,0.0294,0.0
+Hybrid (RRF),sambal terasi bawang tahan lama,0.0,0.0,0.1429,0.0
+Hybrid (RRF),olahan daging sapi empuk bumbu kecap,0.0,0.0,0.0294,0.0
+Hybrid (RRF),sup hangat saat cuaca dingin,0.0,0.0,0.011,0.0
+Hybrid (RRF),gorengan renyah untuk teman minum teh,0.0,0.0,0.0556,0.0
+Hybrid (RRF),menu sarapan cepat tanpa ribet,0.2,0.2,1.0,0.2
+Hybrid (RRF),hidangan laut bakar bumbu marinasi,0.0,0.0,0.013,0.0

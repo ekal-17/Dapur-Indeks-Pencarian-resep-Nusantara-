@@ -1,0 +1,5 @@
+Metode,Precision@5,Recall@5,MRR,MAP@5
+BM25,0.04,0.04,0.1627,0.025
+Semantic Search,0.02,0.02,0.1297,0.02
+Hybrid (RRF),0.02,0.02,0.1546,0.02
+TF-IDF/VSM,0.02,0.02,0.0983,0.01
