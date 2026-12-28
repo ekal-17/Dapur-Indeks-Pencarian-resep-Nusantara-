@@ -9,8 +9,7 @@ Prototipe aplikasi pencarian resep kuliner Indonesia berbasis **Streamlit** untu
 ## Identitas Proyek
 
 - **Model Embedding:** `sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2`
-- **Live Demo (Streamlit):** `https://[isi-url-streamlit-anda].streamlit.app`
-- **Video Demonstrasi:** `https://[isi-url-video-demo-anda]`
+- **Link web (Streamlit):** `https://dapur-indeks.streamlit.app/`
 
 ---
 
