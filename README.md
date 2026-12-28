@@ -99,12 +99,7 @@ Dapur-Indeks-Pencarian-resep-Nusantara/
    pip install -r requirements.txt
    ```
 
-4. **(Opsional) Precompute embedding ke `data/doc_embeddings.npy` agar *loading* awal lebih cepat:**
-   ```powershell
-   python -c "import re, numpy as np, pandas as pd; from pathlib import Path; from sentence_transformers import SentenceTransformer; p = Path('data/dataset_crawling_kuliner_200.csv'); df = pd.read_csv(p); col = next(c for c in ['content','text','deskripsi','resep','body','isi'] if c in df.columns); texts = df[col].fillna('').astype(str).apply(lambda s: re.sub(r'\s+',' ',s).strip()); texts = texts[texts.str.len()>0].drop_duplicates().tolist(); m = SentenceTransformer('sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2'); emb = m.encode(texts, convert_to_numpy=True, normalize_embeddings=True, show_progress_bar=True); np.save('data/doc_embeddings.npy', emb); print(emb.shape)"
-   ```
-
-5. **Jalankan aplikasi Streamlit:**
+4. **Jalankan aplikasi Streamlit:**
    ```powershell
    streamlit run app.py
    ```
