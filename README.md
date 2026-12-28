@@ -16,11 +16,12 @@ Prototipe aplikasi pencarian resep kuliner Indonesia berbasis **Streamlit** untu
 
 ## Struktur Folder
 
-Struktur direktori proyek di lokal (`D:\Tugas 3 Temu Kembali Informasi`):
+Struktur direktori proyek di lokal (`D:\Dapur-Indeks-Pencarian-resep-Nusantara`):
 
 ```text
 Dapur-Indeks-Pencarian-resep-Nusantara/
 ├── data/
+├── doc_embeddings.npy # (Opsional) Precomputed embedding korpus; jika tidak ada, aplikasi menghitung otomatis saat run pertama
 │   ├── dataset_crawling_kuliner_200.csv # 200 dokumen unik hasil crawling Tugas 1
 │   └── ground_truth_kuliner.json        # 10 query tetap & set doc_id relevan
 ├── outputs/
